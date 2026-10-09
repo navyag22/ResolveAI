@@ -28,3 +28,6 @@ data/raw/
 
 #Test message1
 #Test message2
+.venv/
+venv
+env
