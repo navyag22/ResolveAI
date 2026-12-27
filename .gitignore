@@ -20,7 +20,7 @@ venv/
 Thumbs.db
 
 # Model files
-*.pkl
+#*.pkl
 *.joblib
 
 # Large/raw datasets
