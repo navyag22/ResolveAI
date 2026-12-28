@@ -31,3 +31,5 @@ data/raw/
 .venv/
 venv
 env
+
+resolveai.db
